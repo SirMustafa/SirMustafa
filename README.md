@@ -66,7 +66,7 @@ endless runner, puzzle, card).
 | **🐔 Rooster Saga: I Believe I Can Fly** | Endless Runner | 2026 | [Steam](https://store.steampowered.com/app/4355520/Rooster_Saga_I_Believe_I_Can_Fly/) · [PlayStation](https://store.playstation.com/tr-tr/concept/10018462) · [Nintendo](https://www.nintendo.com/us/store/products/rooster-saga-i-believe-i-can-fly-switch/) |
 | **🪤 Why Me** | 2D Platformer | 2025 | [Steam](https://store.steampowered.com/app/3899980/Why_Me/) · [PlayStation](https://store.playstation.com/tr-tr/product/UB0928-PPSA33078_00-0857852576232605) · [Nintendo](https://www.nintendo.com/us/store/products/why-me-switch/) |
 | **💥 Blast Frenzy** | Puzzle | 2024 | [PlayStation](https://store.playstation.com/tr-tr/product/EP5823-PPSA22681_00-BLASTFRENZYPS5EU) |
-| **🃏 Duno** | Card Game | 2024 | itch.io |
+| **🃏 Duno** | Card Game | 2024 | [itch.io](https://sirmustafa.itch.io/duno) |
 
 > 🔧 On **Rooster Saga** I built the endless structure — designing the difficulty curve and the system
 > that introduces obstacles, enemies and power-ups along it. On **Why Me** I focused on getting multiple
